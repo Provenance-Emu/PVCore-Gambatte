@@ -1,0 +1,4 @@
+[submodule "Sources/libgambatte/gambatte"]
+	path = Sources/libgambatte/gambatte
+	url = https://github.com/Provenance-Emu/gambatte-core.git
+	branch = Provenance-master
